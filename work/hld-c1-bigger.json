@@ -1,0 +1,1 @@
+{"app":"daemon","at":1798731650522,"d":{"links":[[0,1],[1,2]],"on":"2026-12-31","parts":[{"cfg":{},"kind":"users","x":-4.8,"z":0},{"cfg":{"n":1,"size":"m"},"kind":"server","x":0,"z":0},{"cfg":{"readRep":true,"rep":0,"shards":1},"kind":"db","x":4.8,"z":0}]},"v":3}
